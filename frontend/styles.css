@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; padding: 20px; }
+.container { max-width: 800px; margin: 0 auto; }
+input, button, textarea { padding: 8px; margin: 6px 0; width: 100%; box-sizing: border-box; }
+.header { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
+.note { border:1px solid #ddd; padding:10px; margin-bottom:8px; border-radius:6px; }
+.small { font-size: 0.9rem; color: #666; }
+.btn { padding:8px 12px; cursor:pointer; border:none; border-radius:6px; }
+.btn-primary { background:#2563eb; color:white; }
+.btn-danger { background:#ef4444; color:white; }
